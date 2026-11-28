@@ -1,8 +1,8 @@
 <p align="center">
-  <a href="https://artcasasa.com"><img src="assets/banner.svg" alt="Pixel robot on top of a stone pyramid, holding a glowing beacon. Art Casasa. AI, data, software and robotics programs, from prototype to production. Always building." width="880"></a>
+  <a href="https://artcasasa.com"><img src="assets/banner.svg" alt="Pixel robot on top of a stone pyramid, holding a glowing beacon. Art Casasa. AI, data, robotics and advanced manufacturing, from prototype to production. Always building." width="880"></a>
 </p>
 
-Engineering and technology executive taking AI, data, software and robotics programs from prototype to production in manufacturing and operations.
+Engineering and technology executive taking AI, data, robotics and advanced manufacturing programs from prototype to production.
 
 I build the first version myself, then work with teams to take it to scale. Today I lead AI strategy and implementation for manufacturers as Principal Advisor at TMAC, University of Houston.
 
