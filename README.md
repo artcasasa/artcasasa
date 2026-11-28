@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Pixel robot on top of a stone pyramid, holding a glowing beacon. Art Casasa. AI, data, software and robotics programs, from prototype to production. Always building." width="880">
+  <a href="https://artcasasa.com"><img src="assets/banner.svg" alt="Pixel robot on top of a stone pyramid, holding a glowing beacon. Art Casasa. AI, data, software and robotics programs, from prototype to production. Always building." width="880"></a>
 </p>
 
 Engineering and technology executive taking AI, data, software and robotics programs from prototype to production in manufacturing and operations.
