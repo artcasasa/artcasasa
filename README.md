@@ -4,24 +4,24 @@
 
 Engineering and technology executive taking AI, data, robotics and advanced manufacturing programs from prototype to production.
 
-I build the first version myself, then work with teams to take it to scale. Today I lead AI strategy and implementation for manufacturers as Principal Advisor at TMAC, University of Houston.
+I build the first version myself, then work with teams to take it to scale. Today I lead AI strategy and implementation for manufacturers as Principal Advisor at TMAC, University of Houston, from operating model to production.
 
 ### Working on
 
-- **[agent-skills](https://github.com/artcasasa/agent-skills)**: **test-review**, my skill for AI coding agents that scores a change's tests against 17 quality items. It is built on the review-and-verify method from David Brownell's code-review skill, which is included with credit.
-- **[Orion](https://github.com/artcasasa/Orion)**: my working copy of the distributed AI platform from Alex Djalali's software engineering course, which I evolve week by week.
+- **[agent-skills](https://github.com/artcasasa/agent-skills)**, where **test-review**, my skill for AI coding agents, scores a change's tests against 17 quality items. It is built on the review-and-verify method from David Brownell's code-review skill, which is included with credit.
+- **[Orion](https://github.com/artcasasa/Orion)**, my working copy of the distributed AI platform from Alex Djalali's software engineering course, which I evolve week by week.
 
 ### Now
 
 - Georgia Tech, MS in Computer Science (in progress)
 - Carnegie Mellon, Chief Data and AI Officer program (in progress)
-- Secretary, ISO/CD 21520, AI in project, programme and portfolio management
+- Secretary, ISO 21520, AI in project, programme and portfolio management
 
 ### Background
 
 Engineering operations, programs and new product development at iRobot, Symbotic, SLB and Pentair.
 
-**Education:** Master of Artificial Intelligence and Master of Finance, Penn State · MBA and MS Manufacturing Engineering, UTEP · BS Mechanical Engineering, Tecnológico de Monterrey
+**Education:** Master of Artificial Intelligence and Master of Finance, Penn State · MBA and MS Manufacturing Engineering, UTEP · BS Mechanical Engineering, minor in Industrial Engineering, Tecnológico de Monterrey
 
 **Certifications:** PMP · PgMP · PfMP · PMI-RMP · PMI-ACP · CSSBB
 
